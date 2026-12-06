@@ -10,7 +10,7 @@
 <a href="https://yoitao.com/"><img src="https://img.shields.io/badge/Website-yoitao.com-0F1B2D?style=for-the-badge&logo=googlechrome&logoColor=F4F1EA" alt="Website" /></a>
 <a href="https://orders.yoitao.com/"><img src="https://img.shields.io/badge/Live_Sandbox-Order_Desk-FF5A1F?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Live Sandbox" /></a>
 <a href="https://app.yoitao.com/#/showcase"><img src="https://img.shields.io/badge/Showcase-AI_Workbench-0B7A64?style=for-the-badge&logo=bookstack&logoColor=white" alt="AI Workbench Showcase" /></a>
-<a href="https://github.com/yoitao-ai/approval-gated-actions/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/yoitao-ai/approval-gated-actions/ci.yml?branch=main&style=for-the-badge&label=Open--Source%20CI&color=1F8A5B" alt="CI Status" /></a>
+<a href="https://github.com/yoitao-ai/approval-gated-actions/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/yoitao-ai/approval-gated-actions/ci.yml?branch=main&style=for-the-badge&label=Open-Source%20CI&color=1F8A5B" alt="CI Status" /></a>
 <a href="https://github.com/haisapan"><img src="https://img.shields.io/badge/Maintainer-@haisapan-33415A?style=for-the-badge&logo=github&logoColor=white" alt="Maintainer" /></a>
 
 <br />

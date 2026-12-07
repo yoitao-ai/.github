@@ -61,14 +61,24 @@ Commercial client repositories stay private under NDA. The public environments b
 | Area | What It Covers | Links |
 |---|---|---|
 | **Order, Finance & CRM Automation** | Production WhatsApp order intake and email/PDF PO-to-RFQ intake into Business Central (email/PDF POs create RFQs first and convert to sales orders after wholesaler confirmation in BC), multi-tenant finance with LLM invoice extraction and OAuth 2.1 MCP, and approval-gated sales CRM with 5-state delivery tracking. | [Case Study](https://yoitao.com/cases/whatsapp-order-agent/) · [AI CRM](https://yoitao.com/solutions/ai-crm/) · [Custom Agents](https://yoitao.com/solutions/custom-agents/) |
-| **Cited RAG Knowledge Agent** *(in-house workbench)* | Multi-knowledge-base Q&A across 7 file formats with document versioning, immediate withdrawal, word-for-word citation checking, and unsourced-claim flags. | [English Walkthrough](https://yoitao.com/live/knowledge-agent/) · [Overview](https://yoitao.com/solutions/knowledge-agent/) |
-| **Cross-Model Spreadsheet Extraction** *(pilot pipeline)* | Dual-model batch extraction for legacy spreadsheets with deterministic source-row verification, third-model tie-breaker, and resumable runs. | [Sample Run Replay](https://recipe-extraction.pages.dev/) |
+| **Cited RAG Knowledge Agent** *(in-house workbench)* | Multi-knowledge-base Q&A across 7 file formats with document versioning, immediate withdrawal, word-for-word citation checking, and unsourced-claim flags. | [English Walkthrough](https://yoitao.com/live/knowledge-agent/) · [Overview](https://yoitao.com/solutions/knowledge-agent/) · [Source Verifier](https://github.com/yoitao-ai/cited-rag-verifier) |
+| **Cross-Model Spreadsheet Extraction** *(pilot pipeline)* | Dual-model batch extraction for legacy spreadsheets with deterministic source-row verification, third-model tie-breaker, and resumable runs. | [Sample Run Replay](https://recipe-extraction.pages.dev/) · [Source Extractor](https://github.com/yoitao-ai/cross-model-extractor) |
 
 ---
 
-### Featured Open Source · [`yoitao-ai/approval-gated-actions`](https://github.com/yoitao-ai/approval-gated-actions)
+### Open-Source Building Blocks & Reference Systems
 
-Zero-runtime-dependency TypeScript reference library for LLM agent write actions: approval gating, separation of duties, SHA-256 payload locks, idempotent claiming, post-write read-back verification, token-scoped MCP tool guard, and a PostgreSQL reference store (`sql/schema.sql`).
+Clean-room libraries and runnable reference systems with automated tests, zero real client data, and interactive local UIs:
+
+| Repository | Stack | What It Demonstrates | CI |
+|---|---|---|---|
+| [**`approval-gated-actions`**](https://github.com/yoitao-ai/approval-gated-actions) | `TypeScript` *(zero deps)* | Approval gate, separation of duties, SHA-256 payload locks, idempotent claiming, read-back verification, token-scoped MCP guard & PostgreSQL schema. | [![CI](https://img.shields.io/github/actions/workflow/status/yoitao-ai/approval-gated-actions/ci.yml?branch=main&label=CI&color=1F8A5B)](https://github.com/yoitao-ai/approval-gated-actions/actions/workflows/ci.yml) |
+| [**`cited-rag-verifier`**](https://github.com/yoitao-ai/cited-rag-verifier) | `TypeScript` *(zero deps)* | Deterministic chunking, document versioning & immediate withdrawal, word-for-word citation verification, unsourced-claim detection & dual-pane Citation Inspector UI. | [![CI](https://img.shields.io/github/actions/workflow/status/yoitao-ai/cited-rag-verifier/ci.yml?branch=main&label=CI&color=1F8A5B)](https://github.com/yoitao-ai/cited-rag-verifier/actions/workflows/ci.yml) |
+| [**`cross-model-extractor`**](https://github.com/yoitao-ai/cross-model-extractor) | `Python` + `Static UI` | Dual-model spreadsheet extraction, deterministic source-row & catalog verification, isolated third-model tie-breaker, resumable ledger & static Audit Report Viewer. | [![CI](https://img.shields.io/github/actions/workflow/status/yoitao-ai/cross-model-extractor/ci.yml?branch=main&label=CI&color=1F8A5B)](https://github.com/yoitao-ai/cross-model-extractor/actions/workflows/ci.yml) |
+| [**`ocr-task-service`**](https://github.com/yoitao-ai/ocr-task-service) | `Python` `FastAPI` | Clean-architecture async OCR microservice with SHA-256 API-key auth, `X-OCR-Scope` isolation, 24h idempotency, streaming validation, retry backoff, PG migration & Workbench UI. | [![CI](https://img.shields.io/github/actions/workflow/status/yoitao-ai/ocr-task-service/ci.yml?branch=main&label=CI&color=1F8A5B)](https://github.com/yoitao-ai/ocr-task-service/actions/workflows/ci.yml) |
+| [**`routeboard`**](https://github.com/yoitao-ai/routeboard) | `Node.js` *(zero deps)* | Delivery dispatch console and interactive SVG route map for Google Route Optimization with hard-constraint validation, `STALE_PROPOSAL` locks & local sandbox preview solver. | [![CI](https://img.shields.io/github/actions/workflow/status/yoitao-ai/routeboard/ci.yml?branch=main&label=CI&color=1F8A5B)](https://github.com/yoitao-ai/routeboard/actions/workflows/ci.yml) |
+
+#### Code Peek · [`yoitao-ai/approval-gated-actions`](https://github.com/yoitao-ai/approval-gated-actions)
 
 ```ts
 // 1. Agent proposes a before/after diff (does not write to the target system)

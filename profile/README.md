@@ -60,7 +60,7 @@ Commercial client repositories stay private under NDA. The public environments b
 
 | Area | What It Covers | Links |
 |---|---|---|
-| **Order, Finance & CRM Automation** | Production WhatsApp/email/PDF order intake into ERP, multi-tenant finance with LLM invoice extraction and OAuth 2.1 MCP, and approval-gated sales CRM with 5-state delivery tracking. | [Case Study](https://yoitao.com/cases/whatsapp-order-agent/) · [AI CRM](https://yoitao.com/solutions/ai-crm/) · [Custom Agents](https://yoitao.com/solutions/custom-agents/) |
+| **Order, Finance & CRM Automation** | Production WhatsApp order intake and email/PDF PO-to-RFQ intake into Business Central (email/PDF POs create RFQs first and convert to sales orders after wholesaler confirmation in BC), multi-tenant finance with LLM invoice extraction and OAuth 2.1 MCP, and approval-gated sales CRM with 5-state delivery tracking. | [Case Study](https://yoitao.com/cases/whatsapp-order-agent/) · [AI CRM](https://yoitao.com/solutions/ai-crm/) · [Custom Agents](https://yoitao.com/solutions/custom-agents/) |
 | **Cited RAG Knowledge Agent** *(in-house workbench)* | Multi-knowledge-base Q&A across 7 file formats with document versioning, immediate withdrawal, word-for-word citation checking, and unsourced-claim flags. | [English Walkthrough](https://yoitao.com/live/knowledge-agent/) · [Overview](https://yoitao.com/solutions/knowledge-agent/) |
 | **Cross-Model Spreadsheet Extraction** *(pilot pipeline)* | Dual-model batch extraction for legacy spreadsheets with deterministic source-row verification, third-model tie-breaker, and resumable runs. | [Sample Run Replay](https://recipe-extraction.pages.dev/) |
 
